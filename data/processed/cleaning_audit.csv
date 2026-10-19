@@ -1,0 +1,14 @@
+"step","count"
+"Source rows",8329
+"Distinct crash IDs",8324
+"Duplicate rows removed",5
+"Distinct injury crashes in source",1276
+"Crashes lacking coordinates",1220
+"Injury crashes lacking coordinates",210
+"Geolocated crashes",7104
+"Geolocated crashes outside boundary",164
+"Crashes inside boundary",6940
+"Injury crashes inside boundary",1038
+"Inside crashes without tract match",0
+"Inside crashes with multiple tract matches",0
+"Inside crashes within 100 m of city boundary",326
